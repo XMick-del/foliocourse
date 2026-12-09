@@ -1,0 +1,6 @@
+{
+  "name": "FolioCourse",
+  "description": "Turn any PDF into an interactive course with guided walkthroughs, live simulations, flashcards, adaptive quizzes, and a grounded tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
